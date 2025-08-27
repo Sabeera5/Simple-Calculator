@@ -1,0 +1,72 @@
+/* button {
+    border-radius: 20px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    text-align: center;
+} */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: pink;
+} 
+
+.outline{
+    border: double 5px;
+    padding: 20px;
+    background-color: grey;
+    height: 400px;
+    width: 300px;
+    gap: 50px;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    border: dotted 3px crimson;
+}
+.cell{
+    padding: 15px;
+    /* height: 20px;
+    width: 30px; */
+    font-size: 25px;
+    border-radius: 20px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    text-align: center;
+    align-items: center;
+    margin-left: 20px;
+    background-color: skyblue;
+}
+.input{
+    margin: 40px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    color: crimson;
+    border-radius: 5px;
+    border: solid 2px saddlebrown;
+}
+h3{
+    border: solid 5px navy;
+    text-align: center;
+    height: 30px;
+    width: 300px;
+    background-color: palevioletred;
+    color: brown;
+    border-radius: 10px;
+}
+
+.p0{
+    font-style: italic;
+    color: pink;
+    background-color: cornsilk;
+    text-decoration: underline;
+    border: solid 1px hotpink;
+}
+
+
